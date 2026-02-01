@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda - DummyJson</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="contenido-encabezado">
+            <h1 class="titulo-marca">«Mi Tienda»</h1>
+            <div class="contenedor-busqueda">
+                <input type="text" id="buscador" placeholder="Buscar productos...">
+                <button id="boton-buscar">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <h2 id="titulo-ventana">Productos Principales</h2>
+        <div id="cuadricula-productos" class="cuadricula"></div>
+    </main>
+
+    <div id="ventana-modal" class="modal">
+        <div class="contenido-modal">
+            <span class="boton-cerrar">&times;</span>
+            <div id="cuerpo-detalle"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
